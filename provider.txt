@@ -1,0 +1,4 @@
+Q- What is provider?
+provider is a plugin tool that is worked as bridge between teraaform and cloud. and its iniate backed aswell
+every cloud platforme have thier diffrent provider
+we can download it from google or command line interface but in terraform we decleare our desired state , that we want provider for azure cloud. lets see what will write to call provider installation.
